@@ -6,13 +6,11 @@ The main script for this project is:
 
 Nuclear.py
 
-This file contains the full simulation or calculation used for the project. Users are encouraged to download the code and experiment with it locally.
+This file contains the full simulation and calculation used for the project. Users are encouraged to download the code and experiment with it locally.
 
 --------------------------------------------------
 
 GETTING THE CODE
-
-Option 1 (Recommended): Clone the repository
 
 Open a terminal and run the following commands:
 
@@ -74,19 +72,11 @@ If the repository is updated and you want the latest version of the code, run:
 git checkout main
 git pull origin main
 
---------------------------------------------------
 
-NOTES
-
-The main script for this project is Nuclear.py.
-
-Users are encouraged to experiment with the code locally. Creating your own branch is recommended if you plan to modify the code.
+You are encouraged to experiment with the code locally. Creating your own branch is recommended if you plan to modify the code.
 
 Changes made in personal branches will not affect the main branch unless they are explicitly merged.
 
 --------------------------------------------------
 
-AUTHOR
-
-ZiLing Chen  
-Phys 375 Nuclear Physics Project
+- Zi
